@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amber Skies — Ring Courier</title>
+<style>
+  html,body{margin:0;height:100%;background:#10131f;overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(120% 100% at 50% 0%,#2a2440 0%,#10131f 70%)}
+  canvas{width:min(100vw,160vh);height:min(62.5vw,100vh);display:block;box-shadow:0 24px 80px rgba(0,0,0,.55);border-radius:6px;cursor:crosshair}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sky" width="1280" height="800" aria-label="Amber Skies flight game"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
